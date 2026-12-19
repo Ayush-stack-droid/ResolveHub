@@ -2,6 +2,17 @@
 
 ResolveHub is a MERN application for reporting and tracking IT incidents. A requester can follow an issue from the first report to resolution. An administrator can prioritize the queue, assign an owner, and record progress in one place.
 
+## Live Demo
+
+🌐 [Launch ResolveHub](https://resolvehub-9qqz.onrender.com)
+
+[API Health Check](https://resolvehub-9qqz.onrender.com/api/health)
+
+Users can register a new account to explore the application.
+
+The application is hosted on Render's free tier.
+The initial request may take some time after inactivity.
+
 ![ResolveHub dashboard with ticket counts, status distribution and recent incidents](screenshots/02-dashboard.png)
 
 ## Try the local demo
